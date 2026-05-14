@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-SOPM820417HMCLRR09
+SOPM820417HMCLRR09
